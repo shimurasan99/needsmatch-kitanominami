@@ -50,6 +50,7 @@ export function MemberDirectory({ initialMembers, q, major, role }: { initialMem
           <option>幹事</option>
           <option>役員</option>
           <option>支部サポーター</option>
+          <option>幹事候補</option>
           <option>準役員</option>
           <option>一般会員</option>
         </select>
