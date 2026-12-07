@@ -36,7 +36,7 @@ export default async function HomePage() {
             </p>
             <div className="mt-8 grid gap-3 sm:flex sm:flex-wrap">
               <ButtonLink href="https://nm2014.jp/guest/?branch_id=333">ゲスト参加する</ButtonLink>
-              <ButtonLink href="https://docs.google.com/forms/d/e/1FAIpQLSfqDcLe-KUF0-XvE74QnfXeEl5dmux8DhRtCmz7a4oY_yx0jQ/viewform?fbclid=IwAR3WXWwXkm5T8SAHRFtY5JhhQJJxsSfwEMLPxMj0oJzBMhoa5FlOSo65SX4" external variant="secondary">
+              <ButtonLink href="/entry" variant="secondary">
                 他支部から参加する
               </ButtonLink>
               <ButtonLink href="/members" variant="ghost">会員紹介を見る</ButtonLink>
